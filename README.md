@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=AlbaraHassan&theme=dracula" alt="AlbaraHassan" /></a> </p>
 
-- 💬 Ask me about **Nestjs, NextJs**
+- 💬 Ask me about **Nestjs, NextJs, FastAPI**
 - 📫 How to reach me **albara.m.hassan@gmail.com**
 
 <div>
