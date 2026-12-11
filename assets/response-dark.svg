@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 356" width="100%" role="img" aria-label="Illustrative JSON response for GET /albara: senior backend engineer who builds FastAPI services, RAG pipelines, agents and MCP tools, cares about evals, cost, latency and failure cases, based in Sarajevo at UTC+1, in production since 2021, working remotely with teams in the UK, EU and the Gulf.">
+<title>Illustrative JSON response for GET /albara: senior backend engineer who builds FastAPI services, RAG pipelines, agents and MCP tools, cares about evals, cost, latency and failure cases, based in Sarajevo at UTC+1, in production since 2021, working remotely with teams in the UK, EU and the Gulf.</title>
+<style>.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace}.ln{animation:ln .45s ease-out both}@keyframes ln{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+.bd{animation:bd 2.6s ease-in-out infinite}@keyframes bd{50%{opacity:.45}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#11161d"/><stop offset="1" stop-color="#0b0f14"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b8dff"/><stop offset="1" stop-color="#3ddbc4"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="829" height="355" rx="14" fill="url(#bg)" stroke="#262d38"/>
+<circle cx="26" cy="24" r="5.5" fill="#262d38"/><circle cx="44" cy="24" r="5.5" fill="#262d38"/><circle cx="62" cy="24" r="5.5" fill="#262d38"/>
+<text class="m" x="415.0" y="28.5" font-size="12" fill="#6e7681" text-anchor="middle">albara: illustrative response</text>
+<line x1="1" y1="48" x2="829" y2="48" stroke="#262d38"/>
+<rect x="24" y="62" width="46" height="24" rx="6" fill="#8b8dff" fill-opacity=".16"/>
+<text class="m" x="47" y="78.5" font-size="12" font-weight="700" fill="#8b8dff" text-anchor="middle">GET</text>
+<text class="m" x="82" y="79" font-size="14" fill="#e6edf3">/albara</text>
+<circle class="bd" cx="634" cy="74" r="4" fill="#3fb950"/>
+<text class="m" x="646" y="78.5" font-size="12.5" fill="#3fb950" font-weight="600">200 OK</text>
+<text class="m" x="806" y="78.5" font-size="12.5" fill="#6e7681" text-anchor="end">application/json</text>
+<line x1="24" y1="98" x2="806" y2="98" stroke="#262d38" stroke-dasharray="2 4"/>
+<text class="m ln" style="animation-delay:0.50s" x="68" y="118" font-size="13.5" xml:space="preserve"><tspan fill="#6e7681">{</tspan></text>
+<text class="m" x="52" y="118" font-size="11.5" fill="#6e7681" opacity=".55" text-anchor="end">1</text>
+<text class="m ln" style="animation-delay:0.59s" x="68" y="141" font-size="13.5" xml:space="preserve">  <tspan fill="#79e2d0">"role"</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#d2dae3">"Senior backend engineer"</tspan><tspan fill="#6e7681">,</tspan></text>
+<text class="m" x="52" y="141" font-size="11.5" fill="#6e7681" opacity=".55" text-anchor="end">2</text>
+<text class="m ln" style="animation-delay:0.68s" x="68" y="164" font-size="13.5" xml:space="preserve">  <tspan fill="#79e2d0">"builds"</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#6e7681">[</tspan><tspan fill="#d2dae3">"FastAPI services"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#d2dae3">"RAG pipelines"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#d2dae3">"agents"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#d2dae3">"MCP tools"</tspan><tspan fill="#6e7681">]</tspan><tspan fill="#6e7681">,</tspan></text>
+<text class="m" x="52" y="164" font-size="11.5" fill="#6e7681" opacity=".55" text-anchor="end">3</text>
+<text class="m ln" style="animation-delay:0.77s" x="68" y="187" font-size="13.5" xml:space="preserve">  <tspan fill="#79e2d0">"cares_about"</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#6e7681">[</tspan><tspan fill="#d2dae3">"evals"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#d2dae3">"cost"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#d2dae3">"latency"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#d2dae3">"failure cases"</tspan><tspan fill="#6e7681">]</tspan><tspan fill="#6e7681">,</tspan></text>
+<text class="m" x="52" y="187" font-size="11.5" fill="#6e7681" opacity=".55" text-anchor="end">4</text>
+<text class="m ln" style="animation-delay:0.86s" x="68" y="210" font-size="13.5" xml:space="preserve">  <tspan fill="#79e2d0">"ships"</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#6e7681">[</tspan><tspan fill="#d2dae3">"services"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#d2dae3">"AI systems"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#d2dae3">"whole products"</tspan><tspan fill="#6e7681">]</tspan><tspan fill="#6e7681">,</tspan></text>
+<text class="m" x="52" y="210" font-size="11.5" fill="#6e7681" opacity=".55" text-anchor="end">5</text>
+<text class="m ln" style="animation-delay:0.95s" x="68" y="233" font-size="13.5" xml:space="preserve">  <tspan fill="#79e2d0">"based_in"</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#d2dae3">"Sarajevo, Bosnia and Herzegovina"</tspan><tspan fill="#6e7681">,</tspan></text>
+<text class="m" x="52" y="233" font-size="11.5" fill="#6e7681" opacity=".55" text-anchor="end">6</text>
+<text class="m ln" style="animation-delay:1.04s" x="68" y="256" font-size="13.5" xml:space="preserve">  <tspan fill="#79e2d0">"timezone"</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#d2dae3">"UTC+1"</tspan><tspan fill="#6e7681">,</tspan></text>
+<text class="m" x="52" y="256" font-size="11.5" fill="#6e7681" opacity=".55" text-anchor="end">7</text>
+<text class="m ln" style="animation-delay:1.13s" x="68" y="279" font-size="13.5" xml:space="preserve">  <tspan fill="#79e2d0">"in_production_since"</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#f0b072">2021</tspan><tspan fill="#6e7681">,</tspan></text>
+<text class="m" x="52" y="279" font-size="11.5" fill="#6e7681" opacity=".55" text-anchor="end">8</text>
+<text class="m ln" style="animation-delay:1.22s" x="68" y="302" font-size="13.5" xml:space="preserve">  <tspan fill="#79e2d0">"works_remotely_with"</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#6e7681">[</tspan><tspan fill="#d2dae3">"UK"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#d2dae3">"EU"</tspan><tspan fill="#6e7681">, </tspan><tspan fill="#d2dae3">"Gulf"</tspan><tspan fill="#6e7681">]</tspan></text>
+<text class="m" x="52" y="302" font-size="11.5" fill="#6e7681" opacity=".55" text-anchor="end">9</text>
+<text class="m ln" style="animation-delay:1.31s" x="68" y="325" font-size="13.5" xml:space="preserve"><tspan fill="#6e7681">}</tspan></text>
+<text class="m" x="52" y="325" font-size="11.5" fill="#6e7681" opacity=".55" text-anchor="end">10</text>
+
+</svg>

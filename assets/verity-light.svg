@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 405 290" width="100%" role="img" aria-label="Verity: desktop data analysis app with a built-in AI analyst. Worksheets, statistics, control charts and dashboards, for Mac and Windows. Opens albarahassan.github.io/verity">
+<title>Verity: desktop data analysis app with a built-in AI analyst. Worksheets, statistics, control charts and dashboards, for Mac and Windows. Opens albarahassan.github.io/verity</title>
+<style>.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace}.dr{stroke-dasharray:460;animation:dr 2.4s ease-out .3s both}@keyframes dr{from{stroke-dashoffset:460}to{stroke-dashoffset:0}}
+.dt{animation:dt .5s ease-out 2.2s both}@keyframes dt{from{opacity:0}to{opacity:1}}
+.al{animation:al 2s ease-out 2.6s infinite;transform-origin:268px 34px;opacity:0}@keyframes al{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.4);opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6f8fa"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#0c9484"/></linearGradient>
+</defs><rect x="0.5" y="0.5" width="404" height="289" rx="14" fill="url(#bg)" stroke="#d8dee4"/>
+<rect x="16.5" y="16.5" width="372" height="100" rx="9" fill="#ffffff" stroke="#d8dee4"/>
+<line x1="28" y1="44" x2="348" y2="44" stroke="#cf222e" stroke-opacity=".7" stroke-dasharray="4 4"/><text class="m" x="378" y="47" font-size="9" fill="#cf222e" text-anchor="end">UCL</text>
+<line x1="28" y1="73" x2="348" y2="73" stroke="#8c959f" stroke-opacity=".5"/><text class="m" x="378" y="76" font-size="9" fill="#8c959f" text-anchor="end">CL</text>
+<line x1="28" y1="102" x2="348" y2="102" stroke="#cf222e" stroke-opacity=".7" stroke-dasharray="4 4"/><text class="m" x="378" y="105" font-size="9" fill="#cf222e" text-anchor="end">LCL</text>
+<path class="dr" d="M28 74 L52 66 L76 80 L100 70 L124 84 L148 62 L172 76 L196 68 L220 82 L244 72 L268 34 L292 70 L316 78 L340 68" fill="none" stroke="#4f46e5" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<g class="dt"><circle cx="28" cy="74" r="2.2" fill="#4f46e5"/><circle cx="52" cy="66" r="2.2" fill="#4f46e5"/><circle cx="76" cy="80" r="2.2" fill="#4f46e5"/><circle cx="100" cy="70" r="2.2" fill="#4f46e5"/><circle cx="124" cy="84" r="2.2" fill="#4f46e5"/><circle cx="148" cy="62" r="2.2" fill="#4f46e5"/><circle cx="172" cy="76" r="2.2" fill="#4f46e5"/><circle cx="196" cy="68" r="2.2" fill="#4f46e5"/><circle cx="220" cy="82" r="2.2" fill="#4f46e5"/><circle cx="244" cy="72" r="2.2" fill="#4f46e5"/><circle cx="292" cy="70" r="2.2" fill="#4f46e5"/><circle cx="316" cy="78" r="2.2" fill="#4f46e5"/><circle cx="340" cy="68" r="2.2" fill="#4f46e5"/><circle class="al" cx="268" cy="34" r="4" fill="#cf222e"/><circle cx="268" cy="34" r="3.4" fill="#cf222e"/></g>
+<text class="s" x="20" y="156" font-size="22" font-weight="700" fill="#0d1117" letter-spacing="-.4">Verity</text>
+<rect x="263.5" y="138.5" width="122" height="24" rx="12" fill="#f3f5f7" stroke="#d8dee4"/>
+<text class="m" x="324.5" y="154.5" font-size="10.5" fill="#57606a" text-anchor="middle">Mac and Windows</text>
+<text class="s" x="20" y="188" font-size="14" fill="#57606a">Desktop data analysis with a built-in AI analyst.</text>
+<text class="s" x="20" y="210" font-size="14" fill="#57606a">Worksheets, statistics, control charts, dashboards.</text>
+<line x1="20" y1="236" x2="385" y2="236" stroke="#d8dee4"/>
+<text class="m" x="20" y="264" font-size="12.5" font-weight="600" fill="#4f46e5">albarahassan.github.io/verity</text>
+<path d="M372 264l9-9m-7 0h7v7" fill="none" stroke="#4f46e5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

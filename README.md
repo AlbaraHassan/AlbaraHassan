@@ -1,37 +1,81 @@
-<img src="https://raw.githubusercontent.com/BEPb/BEPb/5c63fa170d1cbbb0b1974f05a3dbe6aca3f5b7f3/assets/Bottom_up.svg" width="100%" />
-<h1 align="center">Hi 👋, I'm Albara</h1>
-<h3 align="center">Software Engineer</h3>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=AlbaraHassan&label=Profile%20views&color=0e75b6&style=flat" alt="AlbaraHassan" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=AlbaraHassan&theme=dracula" alt="AlbaraHassan" /></a> </p>
-
-- 💬 Ask me about **Nestjs, NextJs, FastAPI**
-- 📫 How to reach me **albara.m.hassan@gmail.com**
-
-<div>
-<a href="https://github.com/AlbaraHassan" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a>
-<a href = "mailto:albara.m.hassan@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-</div><h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/albara-m-hassan/" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/linked-in-alt.svg" height="30" width="40" /></a></p>
-
-<h3 align="left">Stars</h3>
-<img align="left" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlbaraHassan&langs_count=8&theme=dracula" alt=AlbaraHassan />
-
-<p>&nbsp;<img align="center" height="180em" src="https://github-readme-stats.vercel.app/api?username=AlbaraHassan&show_icons=true&locale=en&theme=dracula" alt="AlbaraHassan" /></p>
-
-<p><img align="center" height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=AlbaraHassan&theme=dracula" alt="AlbaraHassan" /></p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><h3 align="center">Statistics</h3>
 <div align="center">
-<a href="https://github.com/AlbaraHassan">
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=AlbaraHassan&theme=dracula" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AlbaraHassan&theme=dracula" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AlbaraHassan&theme=dracula" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AlbaraHassan&theme=dracula" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AlbaraHassan&theme=dracula" height="180em" />
-</div>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><h2 align="left">⚡Activity Graph:</h2>
-<img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=AlbaraHassan&theme=dracula"/>
 
-<img src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Albara Hassan. Senior backend engineer. I build production AI systems, measure them, and ship whole products." width="100%">
+</picture>
+
+</div>
+
+<br>
+
+I build Python/FastAPI services and the AI systems on top of them: RAG pipelines, agents and MCP tools. I care most about the part after the demo: evals, cost, latency and failure cases.
+
+Based in Sarajevo, Bosnia and Herzegovina (UTC+1). Five years in production, working remotely with teams in the UK, EU and the Gulf.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/response-dark.svg">
+  <img src="assets/response-light.svg" alt="Illustrative JSON response for GET /albara. Role: senior backend engineer. Builds: FastAPI services, RAG pipelines, agents, MCP tools. Cares about: evals, cost, latency, failure cases. Based in Sarajevo, UTC+1. In production since 2021. Works remotely with the UK, EU and Gulf." width="100%">
+</picture>
+
+</div>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
+## Things I've shipped
+
+<p align="center">
+<a href="https://albarahassan.github.io/verity/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/verity-dark.svg"><img src="assets/verity-light.svg" alt="Verity: desktop data analysis app with a built-in AI analyst. Worksheets, statistics, control charts and dashboards, for Mac and Windows." width="49%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ios-dark.svg"><img src="assets/ios-light.svg" alt="Indie iPhone and Mac apps live on the App Store: Morsel, Proof, Pilot and Kandilj." width="49%"></picture>
+</p>
+
+- **[Verity](https://albarahassan.github.io/verity/)**: desktop data analysis app with a built-in AI analyst (worksheets, statistics, control charts, dashboards), for Mac and Windows.
+- **Indie iPhone and Mac apps** on the App Store: Morsel, Proof, Pilot, Kandilj.
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
+## What I've done at work
+
+- Production RAG and agentic systems on the Claude API, LangChain and vector stores
+- Multi-tenant ERP architecture for the Saudi market, including ZATCA e-invoicing compliance
+- Backend services in Python/FastAPI and Node/NestJS on Postgres, AWS and Azure
+
+Client code is private, so my public repos are where you can see how I work.
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
+## How I work
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/how-dark.svg">
+  <img src="assets/how-light.svg" alt="Pipeline: ingest, retrieve, evaluate, ship, looping until the number holds. 1: I write the decision down before the code. 2: I do not trust an LLM feature until it has a test set and a number. 3: I use coding agents every day and review everything they write." width="100%">
+</picture>
+
+</div>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
+## Stack
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Backend: Python, FastAPI, TypeScript, Node, NestJS. Data: PostgreSQL, pgvector, Redis, Qdrant, ChromaDB. AI: Claude API, MCP, LangChain, RAG, evals. Infra: Docker, AWS, Azure. Also: React, and Rust for side projects." width="100%">
+</picture>
+
+</div>
+
+> **Currently building:** an Arabic and English RAG with a real eval harness, in public soon.
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
+<p align="center">
+<a href="https://albarahassan.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" alt="Website: albarahassan.com" width="250"></picture></a>
+<a href="https://www.linkedin.com/in/albara-m-hassan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn: albara-m-hassan" width="250"></picture></a>
+<a href="mailto:albara.m.hassan@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="Email: albara.m.hassan@gmail.com" width="250"></picture></a>
+</p>
