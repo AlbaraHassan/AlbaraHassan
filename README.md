@@ -32,7 +32,22 @@ Based in Sarajevo, Bosnia and Herzegovina (UTC+1). Five years in production, wor
 </p>
 
 - **[Verity](https://albarahassan.github.io/verity/)**: desktop data analysis app with a built-in AI analyst (worksheets, statistics, control charts, dashboards), for Mac and Windows.
+- **[Workboard](https://github.com/AlbaraHassan/workboard)**: a developer operations dashboard that shows whose move it is on every pull request. Open source.
 - **Indie iPhone and Mac apps** on the App Store: Morsel, Proof, Pilot, Kandilj.
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
+## Workboard
+
+<p align="center">
+<a href="https://github.com/AlbaraHassan/workboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/workboard-dark.svg"><img src="assets/workboard-light.svg" alt="Workboard. See whose move it is. A pane beside your coding session for pull requests, loose ends and unpushed work. Open source, MIT." width="100%"></picture></a>
+</p>
+
+My developer operations dashboard, docked beside the coding session. It sorts every pull request by whose move it is, keeps the messages I never sent and the work I never pushed, and asks before anything is pushed or posted.
+
+- **One line to install.** No server, no account, no telemetry.
+- **TypeScript**, with 101 tests and no build step.
+- **[Open source](https://github.com/AlbaraHassan/workboard)** under MIT.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
